@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A 350-hour searchable speech corpus of Gaelg (Manx)"
+title: "What's the point of speech and language technologies: creating a searchable corpus of spoken Manx."
 date: 2026-12-03
 description: "What's the point of speech and language technologies: creating a searchable corpus of spoken Manx."
 crosspost: true   # propagate this post to the Gaelg AI blog
@@ -17,7 +17,7 @@ What about endangered languages? What do their communities need from technology,
   <p style="margin: 0.35rem 0 0; font-style: italic;">an honest attempt at improvement that ends up making things worse</p>
 </div>
 
-Modern technology is particularly prone to *Verschlimmbesserung*, and nowhere is this more evident than at the intersection of AI and endangered languages. For instance, large tech companies regularly claim support for endangered languages long before the technology becomes useful to the people who speak them. This means mistakes, and in a language with few speakers, there may be nobody around to spot them. The output may then end up being treated as a source of truth, with errors being passed on to learners. There are many more specific examples of harm, too many to list in fact, and not only from big tech, but also from independent researchers and linguists that have the best of intentions.
+Modern technology is particularly prone to *Verschlimmbesserung*, and nowhere is this more evident than at the intersection of AI and endangered languages. For instance, large tech companies regularly claim support for endangered languages long before the technology becomes useful to the people who speak them. This means mistakes, and in a language with few speakers, there may be nobody around to spot them. The output may then end up being treated as a source of truth, with errors being passed on to learners. There are many more specific examples of harm, too many to list in fact, and not only from big tech, but also from independent researchers and linguists who have the best of intentions.
 
 Going into my PhD, I was determined to avoid such a thing. But I'm a techno-optimist, and I often get overly excited about what speech and language tools can do. And like the proverbial toddler with a hammer, I find myself defaulting to similar habits to those I like to criticise. I've made mistakes as a result, some of which I can't go into, and some I can:
 
