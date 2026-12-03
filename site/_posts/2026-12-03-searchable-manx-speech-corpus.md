@@ -6,8 +6,6 @@ description: "What's the point of speech and language technologies: creating a s
 crosspost: true   # propagate this post to the Gaelg AI blog
 ---
 
-## What's the point?
-
 What is the point of speech and language technology? The obvious answer is: it depends... It depends on who you are, the problems you face, and what you need the technology to do. For an avid traveller, translation tools are often indispensable. For a business, it may be about automating workflows or engaging with customers. Or, if you're my friend Luke, you use Alexa to pop the kettle on, saving yourself an arduous 5-metre trek to the kitchen.
 
 What about endangered languages? What do their communities need from technology, if anything? I ask myself this question a lot, partly as a consequence of my PhD work, but also because I feel it's in some way tied to my identity, being a (not so good) speaker of Manx Gaelic from the Isle of Man. I can't claim to be close to an answer, but I do feel I've picked up a few experiences along the way that may be slightly interesting or relatable to those building things. 
