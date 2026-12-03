@@ -12,8 +12,10 @@ What is the point of speech and language technology? The obvious answer is: it d
 
 What about endangered languages? What do their communities need from technology, if anything? I ask myself this question a lot, partly as a consequence of my PhD work, but also because I feel it's in some way tied to my identity, being a (not so good) speaker of Manx Gaelic from the Isle of Man. I can't claim to be close to an answer, but I do feel I've picked up a few experiences along the way that may be slightly interesting or relatable to those building things. 
 
-**Verschlimmbesserung** *n.* (German)
-: the act of making something worse whilst honestly trying to make it better
+<div style="margin: 1.6rem 0; padding: 0.9rem 1.2rem; border-left: 3px solid rgba(127, 127, 127, 0.5); background: rgba(127, 127, 127, 0.08); border-radius: 0 6px 6px 0;">
+  <p style="margin: 0;"><strong>Verschlimmbesserung</strong> <span style="opacity: 0.7;"><em>n.</em> (German)</span></p>
+  <p style="margin: 0.35rem 0 0; font-style: italic;">an honest attempt at improvement that ends up making things worse</p>
+</div>
 
 Modern technology is particularly prone to *Verschlimmbesserung*, and nowhere is this more evident than at the intersection of AI and endangered languages. For instance, large tech companies regularly claim support for endangered languages long before the technology becomes useful to the people who speak them. This means mistakes, and in a language with few speakers, there may be nobody around to spot them. The output may then end up being treated as a source of truth, with errors being passed on to learners. There are many more specific examples of harm, too many to list in fact, and not only from big tech, but also from independent researchers and linguists that have the best of intentions.
 
