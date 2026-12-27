@@ -9,27 +9,50 @@ permalink: /samples/manx-tts-orry/
 
 <style>
   .tts-section > h2 { margin: 2rem 0 0.2rem; }
-  .tts-section > p { margin: 0 0 0.4rem; opacity: 0.7; font-size: 0.9em; }
-  .tts-sample { margin: 1.1rem 0 1.4rem; }
-  .tts-sample > p { margin: 0 0 0.4rem; }
-  .tts-pair {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.5rem 1rem;
+  .tts-section > p { margin: 0 0 0.6rem; opacity: 0.7; font-size: 0.9em; }
+  /* Override the theme's default table look (cell borders, header fill, zebra rows). */
+  table.tts-table { width: 100%; border-collapse: collapse; border: 0; background: none; }
+  table.tts-table tr, table.tts-table thead, table.tts-table tbody { background: none; }
+  table.tts-table th, table.tts-table td {
+    padding: 0.6rem 0.5rem;
+    text-align: left;
+    vertical-align: middle;
+    background: none;
+    border: 0;
+    border-top: 1px solid rgba(128, 128, 128, 0.2);
   }
-  @media (max-width: 560px) {
-    .tts-pair { grid-template-columns: 1fr; }
-  }
-  .tts-pair figure { margin: 0; min-width: 0; }
-  .tts-pair figcaption {
-    font-size: 0.75em;
-    font-weight: 600;
+  table.tts-table thead th {
+    border-top: none;
+    border-bottom: 2px solid rgba(128, 128, 128, 0.35);
+    padding-top: 0.2rem;
+    padding-bottom: 0.4rem;
+    font-size: 0.8em;
     text-transform: uppercase;
-    letter-spacing: 0.02em;
-    opacity: 0.6;
-    margin-bottom: 0.2rem;
+    letter-spacing: 0.03em;
+    opacity: 0.75;
   }
-  .tts-pair audio { display: block; width: 100%; height: 34px; }
+  table.tts-table th:first-child, table.tts-table td:first-child { padding-left: 0; }
+  table.tts-table th:last-child, table.tts-table td:last-child { padding-right: 0; }
+  table.tts-table .tts-play { width: 3rem; text-align: center; }
+  .play-btn {
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border: 1.5px solid currentColor;
+    border-radius: 50%;
+    background: transparent;
+    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0.7;
+  }
+  .play-btn:hover, .play-btn:focus-visible { opacity: 1; }
+  .play-btn.is-playing { opacity: 1; background: rgba(128, 128, 128, 0.2); }
+  .play-btn svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }
+  .play-btn .i-pause, .play-btn.is-playing .i-play { display: none; }
+  .play-btn.is-playing .i-pause { display: block; }
   .tts-credit { margin-top: 2rem; font-size: 0.85em; opacity: 0.6; }
 </style>
 
@@ -41,35 +64,61 @@ permalink: /samples/manx-tts-orry/
   Each sentence is read by the previous model (v1) and by the new model, v2 (Orry).
 </p>
 
+{% capture play_icons %}<svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>{% endcapture %}
+
 {% for section in site.data.manx_tts_orry %}
 <section class="tts-section">
   <h2>{{ section.title }}</h2>
   {% if section.intro %}<p>{{ section.intro }}</p>{% endif %}
-  {% for s in section.samples %}
-  <div class="tts-sample" id="{{ s.id }}">
-    <p lang="gv">{{ s.text | escape }}</p>
-    <div class="tts-pair">
-      <figure>
-        <figcaption>v1</figcaption>
-        <audio controls preload="none" src="{{ '/assets/manx-tts-orry/' | append: s.id | append: '-v1.mp3' | relative_url }}"></audio>
-      </figure>
-      <figure>
-        <figcaption>v2 (Orry)</figcaption>
-        <audio controls preload="none" src="{{ '/assets/manx-tts-orry/' | append: s.id | append: '-orry.mp3' | relative_url }}"></audio>
-      </figure>
-    </div>
-  </div>
-  {% endfor %}
+  <table class="tts-table">
+    <thead>
+      <tr><th>Utterance</th><th class="tts-play">V1</th><th class="tts-play">V2</th></tr>
+    </thead>
+    <tbody>
+      {% for s in section.samples %}
+      <tr id="{{ s.id }}">
+        <td lang="gv">{{ s.text | escape }}</td>
+        <td class="tts-play">
+          <button type="button" class="play-btn" aria-label="Play V1">{{ play_icons }}</button>
+          <audio preload="none" src="{{ '/assets/manx-tts-orry/' | append: s.id | append: '-v1.mp3' | relative_url }}"></audio>
+        </td>
+        <td class="tts-play">
+          <button type="button" class="play-btn" aria-label="Play V2">{{ play_icons }}</button>
+          <audio preload="none" src="{{ '/assets/manx-tts-orry/' | append: s.id | append: '-orry.mp3' | relative_url }}"></audio>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
 </section>
 {% endfor %}
 
 <p class="tts-credit">Sentences are taken from published Manx writing and recordings.</p>
 
 <script>
-  // Starting one clip pauses any other, so comparisons don't overlap.
-  document.addEventListener('play', function (e) {
-    document.querySelectorAll('audio').forEach(function (a) {
-      if (a !== e.target) a.pause();
+  // Each button plays/pauses the clip next to it; starting one stops the rest.
+  (function () {
+    var buttons = document.querySelectorAll('.play-btn');
+    buttons.forEach(function (btn) {
+      var audio = btn.nextElementSibling;
+      var label = btn.getAttribute('aria-label').replace('Play ', '');
+      function sync(playing) {
+        btn.classList.toggle('is-playing', playing);
+        btn.setAttribute('aria-label', (playing ? 'Pause ' : 'Play ') + label);
+      }
+      btn.addEventListener('click', function () {
+        if (audio.paused) {
+          document.querySelectorAll('.tts-table audio').forEach(function (a) {
+            if (a !== audio) { a.pause(); a.currentTime = 0; }
+          });
+          audio.play();
+        } else {
+          audio.pause();
+        }
+      });
+      audio.addEventListener('play', function () { sync(true); });
+      audio.addEventListener('pause', function () { sync(false); });
+      audio.addEventListener('ended', function () { audio.currentTime = 0; sync(false); });
     });
-  }, true);
+  })();
 </script>
