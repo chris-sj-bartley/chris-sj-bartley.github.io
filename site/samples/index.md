@@ -16,8 +16,8 @@ permalink: /samples/
 
 <ul class="pub-list">
   <li>
-    <span class="pub-title"><a href="{{ '/samples/manx-tts-orry/' | relative_url }}">Manx text-to-speech: v1 and Orry</a></span><br>
-    Fifteen Manx sentences read by v1 and by the new Orry model, side by side:
+    <span class="pub-title"><a href="{{ '/samples/manx-tts-orry/' | relative_url }}">Manx text-to-speech: v1 and v2 (Orry)</a></span><br>
+    Fifteen Manx sentences read by v1 and by the new v2 (Orry) model, side by side:
     Manx prose, abbreviations, prices and dates, and mixed Manx and English.
   </li>
   <li>

@@ -2,7 +2,7 @@
 # Each sample has a v1 and an Orry clip at
 #   /assets/manx-tts-orry/<id>-v1.mp3 and /assets/manx-tts-orry/<id>-orry.mp3
 
-- title: Manx
+- title: Manx only
   samples:
     - id: starry
       text: Va oie vraew dy jarroo ayn as rollageyn yn aer soilshean gyn bodjal erbee ry-akin.
@@ -16,7 +16,7 @@
       text: Cha row monney echey ry-yannoo as myr shen ghow eh toshiaght dy vroddey yn yiarn lesh y vair echey.
 
 - title: Numbers and abbreviations
-  intro: Orry reads these as Manx words. v1 reads numbers in English and spells out abbreviations.
+  intro: v2 reads these as Manx words. v1 reads numbers in English and spells out abbreviations.
   samples:
     - id: mnr
       text: Rere Mnr Moore, va Yernagh kionefenish as cha doig eh ny focklyn shen er chor erbee!
@@ -29,8 +29,8 @@
     - id: year
       text: Va'n Cheshaght currit er bun sy vlein 1899.
 
-- title: Manx and English
-  intro: Orry switches to English pronunciation for the English parts. v1 reads everything as Manx.
+- title: Manx and English (Mixed)
+  intro: v2 switches to English pronunciation for the English parts. v1 reads everything as Manx.
   samples:
     - id: heritage
       text: T'eh enmyssit 'The Heritage Crusade and the Spoils of History', liorish David Lowenthal.

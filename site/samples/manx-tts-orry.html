@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Manx text-to-speech: v1 and Orry"
+title: "Manx text-to-speech: v1 and v2 (Orry)"
 description: >-
-  Fifteen Manx sentences read by v1 and by Orry, a new Manx Gaelic
+  Fifteen Manx sentences read by v1 and by v2 (Orry), a new Manx Gaelic
   text-to-speech model.
 permalink: /samples/manx-tts-orry/
 ---
@@ -34,11 +34,11 @@ permalink: /samples/manx-tts-orry/
 </style>
 
 <header class="page-header">
-  <h1>Manx text-to-speech: v1 and Orry</h1>
+  <h1>Manx text-to-speech: v1 and v2 (Orry)</h1>
 </header>
 
 <p>
-  Each sentence is read by the previous model (v1) and by the new model, Orry.
+  Each sentence is read by the previous model (v1) and by the new model, v2 (Orry).
 </p>
 
 {% for section in site.data.manx_tts_orry %}
@@ -54,7 +54,7 @@ permalink: /samples/manx-tts-orry/
         <audio controls preload="none" src="{{ '/assets/manx-tts-orry/' | append: s.id | append: '-v1.mp3' | relative_url }}"></audio>
       </figure>
       <figure>
-        <figcaption>Orry</figcaption>
+        <figcaption>v2 (Orry)</figcaption>
         <audio controls preload="none" src="{{ '/assets/manx-tts-orry/' | append: s.id | append: '-orry.mp3' | relative_url }}"></audio>
       </figure>
     </div>
