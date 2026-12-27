@@ -1,163 +1,44 @@
 # Samples for /samples/manx-tts-orry/ (rendered by samples/manx-tts-orry.html).
 # Each sample has a v1 and an Orry clip at
 #   /assets/manx-tts-orry/<id>-v1.mp3 and /assets/manx-tts-orry/<id>-orry.mp3
-# `text` and `gloss` are plain text (escaped when rendered); `note` and
-# `source` may contain inline HTML.
 
 - title: Manx
-  intro: Sentences by Manx writers and speakers.
   samples:
     - id: starry
-      title: A starry night
-      text: >-
-        Va oie vraew dy jarroo ayn as rollageyn yn aer soilshean gyn bodjal
-        erbee ry-akin.
-      gloss: >-
-        It was a fine night indeed with the stars in the sky shining without a
-        cloud at all to be seen.
-      source: Skeeal Cholin
-
+      text: Va oie vraew dy jarroo ayn as rollageyn yn aer soilshean gyn bodjal erbee ry-akin.
     - id: supper
-      title: Going home for supper
-      text: >-
-        Un oie hie eh thie as hooar eh yn lhongey echey as eisht hie eh lesh
-        shilley er y 'neen saa echey.
-      gloss: >-
-        One night he went home and he got his meal and then he went to see his
-        youngest daughter.
-      source: Ned Maddrell, Yn Gaaue
-
+      text: Un oie hie eh thie as hooar eh yn lhongey echey as eisht hie eh lesh shilley er y 'neen saa echey.
     - id: breeze
-      title: A calm sea
-      text: >-
-        V'eh feer chiune as aalin, agh tra va shin er boayrd haink farrane beg
-        dy gheay voish yn twoaie.
-      gloss: >-
-        It was very calm and fine, but when we were on board there came a
-        little breath of wind from the north.
-      source: Reddyn ren taghyrt ayns my vea hene
-
+      text: V'eh feer chiune as aalin, agh tra va shin er boayrd haink farrane beg dy gheay voish yn twoaie.
     - id: herring
-      title: The herring catch
-      text: >-
-        Ayns yn voghrey ren shin troggal mysh shiaght meaishyn dy scaddan.
-      gloss: >-
-        In the morning we lifted about seven measures of herring.
-      source: Reddyn ren taghyrt ayns my vea hene
-
+      text: Ayns yn voghrey ren shin troggal mysh shiaght meaishyn dy scaddan.
     - id: finger
-      title: Poking the iron
-      text: >-
-        Cha row monney echey ry-yannoo as myr shen ghow eh toshiaght dy vroddey
-        yn yiarn lesh y vair echey.
-      gloss: >-
-        He didn't have much to do and so he began to poke the iron with his
-        finger.
-      source: Skeeal Cholin
+      text: Cha row monney echey ry-yannoo as myr shen ghow eh toshiaght dy vroddey yn yiarn lesh y vair echey.
 
-- title: Better input handling
-  intro: >-
-    Orry turns abbreviations, prices and dates into Manx words before speaking.
-    v1 had only English rules for numbers and none for Manx abbreviations.
+- title: Numbers and abbreviations
+  intro: Orry reads these as Manx words. v1 reads numbers in English and spells out abbreviations.
   samples:
     - id: mnr
-      title: "Title: Mnr"
-      text: >-
-        Rere Mnr Moore, va Yernagh kionefenish as cha doig eh ny focklyn shen
-        er chor erbee!
-      note: >-
-        Orry says <i lang="gv">mainshter Moore</i>. v1 gets the bare letters
-        <i>mnr</i>.
-      source: Skeeal Harry Boyde
-
+      text: Rere Mnr Moore, va Yernagh kionefenish as cha doig eh ny focklyn shen er chor erbee!
     - id: abbrev
-      title: "Abbreviation: m.s."
-      text: >-
-        Ayns Sostyn, m.s., ta Shirveishagh yn Eiraght dellal rish y cronghyr.
-      note: >-
-        Orry says <i lang="gv">myr sampleyr</i> (for example). v1 gets the bare
-        letters.
-      source: >-
-        Yn Chynskyl-Eiraght, where <i lang="gv">myr sampleyr</i> is written in
-        full
-
+      text: Ayns Sostyn, m.s., ta Shirveishagh yn Eiraght dellal rish y cronghyr.
     - id: price
-      title: Price
-      text: >-
-        Aghterbee, ta boteil dy ushtey-vea costal £15.
-      note: >-
-        Orry says <i lang="gv">queig punt jeig</i>.
-      source: Foddeeaght son y Vooar-heer
-
+      text: Aghterbee, ta boteil dy ushtey-vea costal £15.
     - id: datetime
-      title: Date and time
-      text: >-
-        Jeheiney yn 19 Mee Houney, ayns Thie Oast Ny Jeelt ayns Rhumsaa, ec
-        8.30 l.m.
-      note: >-
-        Orry says <i lang="gv">yn nuyoo laa jeig Mee Houney</i>, then
-        <i lang="gv">lieh oor lurg hoght fastyr</i>. A notice for Friday
-        19 November at 8.30 p.m.
-      source: Bing Chonnree
-
+      text: Jeheiney yn 19 Mee Houney, ayns Thie Oast Ny Jeelt ayns Rhumsaa, ec 8.30 l.m.
     - id: year
-      title: Year
-      text: >-
-        Va'n Cheshaght currit er bun sy vlein 1899.
-      gloss: >-
-        The Society was founded in the year 1899.
-      note: >-
-        Orry says <i lang="gv">hoght cheead jeig kiare feed as nuy-jeig</i>.
-      source: Conversational Manx
+      text: Va'n Cheshaght currit er bun sy vlein 1899.
 
-- title: Bilingual
-  intro: >-
-    Orry finds the English and switches pronunciation inside the sentence.
-    v1 reads everything as Manx.
+- title: Manx and English
+  intro: Orry switches to English pronunciation for the English parts. v1 reads everything as Manx.
   samples:
     - id: heritage
-      title: An English book title
-      text: >-
-        T'eh enmyssit 'The Heritage Crusade and the Spoils of History', liorish
-        David Lowenthal.
-      source: Yn Chynskyl-Eiraght
-
+      text: T'eh enmyssit 'The Heritage Crusade and the Spoils of History', liorish David Lowenthal.
     - id: kiss
-      title: English speech inside Manx
-      text: >-
-        Eisht v'eh gra roo ayns Baarle, "Kiss the book ye dog ye, pack away ye
-        rogue ye."
-      gloss: >-
-        Then he said to them in English, 'Kiss the Book ye dog ye, pack away ye
-        rogue ye.'
-      source: Toshiagh-jioarey as y Caashey
-
+      text: Eisht v'eh gra roo ayns Baarle, "Kiss the book ye dog ye, pack away ye rogue ye."
     - id: bewitched
-      title: A storyteller switching languages
-      text: >-
-        'Aw, t'ee bwoailtagh', he said, 'T'ee braddagh, as ta'n Jouyl aynjee,
-        but t'ee mie da ny curn'.
-      gloss: >-
-        'Aw, she is bewitched', he said, 'She is thievish, and the Devil is in
-        her, but she is good for the can' (milk).
-      source: Skeealyn Vannin, Disk 1 Track 9
-
+      text: "'Aw, t'ee bwoailtagh', he said, 'T'ee braddagh, as ta'n Jouyl aynjee, but t'ee mie da ny curn'."
     - id: society
-      title: English names in a Manx sentence
-      text: >-
-        Tra v'eh aeg, ren eh joinal yn Isle of Man Natural History and
-        Antiquarian Society, yn Manx Conservation Council, as Friends of Manx
-        Museum.
-      gloss: >-
-        As a young man, he joined the Isle of Man Natural History and
-        Antiquarian Society, the Manx Conservation Council, and the Friends of
-        Manx Museum.
-      source: Culture Vannin Annual Report 2020–21
-
+      text: Tra v'eh aeg, ren eh joinal yn Isle of Man Natural History and Antiquarian Society, yn Manx Conservation Council, as Friends of Manx Museum.
     - id: work
-      title: A sentence and its translation
-      text: >-
-        Cha nel mee goll dy jannoo monney obbyr nish. I am not going to do much
-        work now.
-      note: The Manx, then its published English.
-      source: Skeealyn Vannin, Disk 1 Track 12
+      text: Cha nel mee goll dy jannoo monney obbyr nish. I am not going to do much work now.
