@@ -2,8 +2,8 @@
 layout: default
 title: Samples
 description: >-
-  Audio and speech demonstrations from my research: cross-speaker
-  voice-conversion training pairs and a Manx text-to-speech demo.
+  Audio and speech demonstrations from my research: Manx text-to-speech
+  samples, voice-conversion output and cross-speaker training pairs.
 permalink: /samples/
 ---
 
@@ -15,6 +15,11 @@ permalink: /samples/
 </header>
 
 <ul class="pub-list">
+  <li>
+    <span class="pub-title"><a href="{{ '/samples/manx-tts-orry/' | relative_url }}">Manx text-to-speech: v1 and Orry</a></span><br>
+    Fifteen Manx sentences read by v1 and by the new Orry model, side by side:
+    Manx prose, abbreviations, prices and dates, and mixed Manx and English.
+  </li>
   <li>
     <span class="pub-title"><a href="{{ '/samples/generated-samples/' | relative_url }}">Voice conversion samples</a></span><br>
     Model output across three conversion tasks &mdash; speaker identity (timbre),

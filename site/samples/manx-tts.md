@@ -41,3 +41,8 @@ model reads it aloud in a choice of voices. The short below shows it in use.
   Prefer YouTube? <a href="https://www.youtube.com/shorts/3GyQQlM79bc">Open the
   video</a>, or try the system yourself at <a href="https://gaelgai.im">gaelgai.im</a>.
 </p>
+
+<p>
+  This video shows v1. To hear it side by side with the newer Orry model, see
+  <a href="{{ '/samples/manx-tts-orry/' | relative_url }}">v1 and Orry compared</a>.
+</p>
