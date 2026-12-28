@@ -43,6 +43,6 @@ model reads it aloud in a choice of voices. The short below shows it in use.
 </p>
 
 <p>
-  This video shows v1. To hear it side by side with the newer v2 (Orry) model, see
+  This video shows v1. To hear it side by side with the newer v2 model, see
   <a href="{{ '/samples/manx-tts-orry/' | relative_url }}">v1 and v2 compared</a>.
 </p>
